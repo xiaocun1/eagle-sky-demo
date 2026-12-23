@@ -1,0 +1,60 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.suo
+
+# Unity generated
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 大文件（视频 / 资源包）
+*.mp4
+*.mov
+*.unitypackage
+*.zip
+*.7z
+*.rar
+
+# 美术与场景资源（本仓库只放代码，Screenshots 例外）
+*.fbx
+*.obj
+*.psd
+*.tga
+*.wav
+*.mp3
+*.ogg
+*.unity
+*.prefab
+*.mat
+*.asset
+*.png
+*.jpg
+*.jpeg
+!Screenshots/*.png
+!Screenshots/*.jpg
+!Screenshots/*.jpeg
